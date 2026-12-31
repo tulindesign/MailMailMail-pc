@@ -6,9 +6,10 @@ Download [MailMailMail-windows.exe](installers/MailMailMail-windows.exe).
 
 SHA-256
 
-A761D32A489A73F4645F3209064AB7C1E8BDD089A68E11BCF2682C8E22F60630
+0F03921A298957EABF9313BFA1721AB709F4089ED1283830E83920B69779AB83
 
 Development source: https://github.com/tulindesign/MailMailMail-pc-dev
+
 
 
 
