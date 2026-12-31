@@ -102,3 +102,4 @@ cargo run --release --features glass-lab --bin mailmailmail
 ## Лицензия
 
 См. файлы и условия в [dev-репозитории](https://github.com/tulindesign/MailMailMail-pc-dev).
+
