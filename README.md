@@ -5,7 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tulindesign/MailMailMail-pc/releases/latest/download/MailMailMail-windows.exe"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-Windows%20EXE-0A84FF?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать для Windows"></a>
+  <a href="https://github.com/tulindesign/MailMailMail-pc/releases/latest/download/MailMailMail-Setup-x64.exe"><img src="https://img.shields.io/badge/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C-Windows-0A84FF?style=for-the-badge&logo=windows&logoColor=white" alt="Установщик для Windows"></a>
+  <a href="https://github.com/tulindesign/MailMailMail-pc/releases/latest/download/MailMailMail-windows.exe"><img src="https://img.shields.io/badge/Portable-Windows%20EXE-4A4A4A?style=for-the-badge&logo=windows&logoColor=white" alt="Переносная версия для Windows"></a>
   <a href="https://github.com/tulindesign/MailMailMail-pc/releases"><img src="https://img.shields.io/badge/%D0%92%D1%81%D0%B5%20%D1%80%D0%B5%D0%BB%D0%B8%D0%B7%D1%8B-4A4A4A?style=for-the-badge&logo=github&logoColor=white" alt="Все релизы"></a>
 </p>
 
@@ -25,15 +26,11 @@ MailMailMail PC — почтовый клиент для Windows с письма
 
 ## Скачать и запустить
 
-1. Откройте страницу [последнего релиза](https://github.com/tulindesign/MailMailMail-pc/releases/latest).
-2. Скачайте `MailMailMail-windows.exe`.
-3. Сверьте [контрольную сумму](#проверка-файла) и перенесите EXE в отдельную папку, доступную для записи только вам.
-4. Запустите файл. Установка и права администратора не требуются.
-5. В настройках выберите «Подключить Exchange». Проверьте адрес сервера, введите данные ящика и пройдите MFA, если этого требует организация.
+1. Скачайте [установщик для Windows](https://github.com/tulindesign/MailMailMail-pc/releases/latest/download/MailMailMail-Setup-x64.exe) и запустите его. Права администратора не нужны.
+2. Откройте **MailMailMail** через меню «Пуск». Удалить приложение можно в «Параметры → Приложения → Установленные приложения».
+3. В настройках выберите «Подключить Exchange». Проверьте адрес сервера, введите данные ящика и пройдите MFA, если этого требует организация.
 
-<p align="center">
-  <a href="https://github.com/tulindesign/MailMailMail-pc/releases/latest/download/MailMailMail-windows.exe"><img src="https://img.shields.io/badge/%E2%86%93%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20MailMailMail-windows.exe-0A84FF?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать MailMailMail для Windows"></a>
-</p>
+Для запуска прямо из файла скачайте [переносный EXE](https://github.com/tulindesign/MailMailMail-pc/releases/latest/download/MailMailMail-windows.exe). Обе сборки используют один локальный профиль Windows и получают обновления из приложения. Перед переходом на установщик завершите переносную версию через меню в трее.
 
 ## Возможности
 
