@@ -1,20 +1,20 @@
 {
-  "tag_name": "v0.2.8",
+  "tag_name": "v0.2.9",
   "draft": false,
   "prerelease": false,
   "assets": [
     {
       "name": "MailMailMail-windows.exe",
       "state": "uploaded",
-      "size": 81190696,
-      "digest": "sha256:54a28ac421db9a445ef55ec21e87150023eabed1824d0907d8910bae05addf28",
-      "browser_download_url": "https://github.com/tulindesign/MailMailMail-pc/releases/download/v0.2.8/MailMailMail-windows.exe"
+      "size": 81472808,
+      "digest": "sha256:312de2d6a84eb264dfe6bc06ec33407b192f1f20fccaad2e2ba57f8670ea57f4",
+      "browser_download_url": "https://github.com/tulindesign/MailMailMail-pc/releases/download/v0.2.9/MailMailMail-windows.exe"
     },
     {
       "name": "MailMailMail-windows.exe.sig",
       "state": "uploaded",
       "size": 384,
-      "browser_download_url": "https://github.com/tulindesign/MailMailMail-pc/releases/download/v0.2.8/MailMailMail-windows.exe.sig"
+      "browser_download_url": "https://github.com/tulindesign/MailMailMail-pc/releases/download/v0.2.9/MailMailMail-windows.exe.sig"
     }
   ]
 }
